@@ -1,5 +1,18 @@
 ## Dev Log - started 12/26/25
-Fixed Coins and Spikes to be functional - 12/24 and 12/25 
+### **Fixed Coins and Spikes to be functional - 12/24 and 12/25**
 
-Made the game menu more themed with images and color changes - 12/26 
+The Spike Class had a simple collision mechanism had many bugs and caused errors. The game felt unpolished with the lagging spikes and disoriented collisions. After redoing the full spike code, all the spikes with the health bar made each level even better. Additionally, the Coin Class had made the coins not show up on the screen so points were randomly added randomly causing confusion. The newly written Coin Class code made the golden circular coins have a clear purpose in the game, and it makes more room for future expansions like using coins to buy player skins or powerups. 
+
+### **Added Dungeon Music Tracks to levels 1-5 - 12/25**
+
+Many of my playtesters had suggested the addition of background music in all of the levels. All the music tracks used are diverse and give off a dungeon theme when used in the game. All of the music files are the mp3 files. 
+
+Music Tracks: 
+[music.mp3](https://github.com/user-attachments/files/24351838/music.mp3)
+ [music2.mp3](https://github.com/user-attachments/files/24351839/music2.mp3)
+ [music3.mp3](https://github.com/user-attachments/files/24351837/music3.mp3)
+ [music4.mp3](https://github.com/user-attachments/files/24351842/music4.mp3)
+ [music5.mp3](https://github.com/user-attachments/files/24351843/music5.mp3)
+
+### **Made the game menu more themed with images and color changes - 12/26**
 
