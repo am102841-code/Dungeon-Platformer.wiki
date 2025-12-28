@@ -16,3 +16,4 @@ Music Tracks:
 
 ### **Made the game menu more themed with images and color changes - 12/26**
 
+The game menu has a grey background compared to the light blue background from before. Additionally, the button colors are now a grey color that fits with the dungeon theme. 
