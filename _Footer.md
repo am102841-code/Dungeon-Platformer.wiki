@@ -19,3 +19,7 @@ Music Tracks:
 ### **Made the game menu more themed with images and color changes - 12/26**
 
 The game menu has a grey background compared to the light blue background from before. Additionally, the button colors are now a grey color that fits with the dungeon theme. The text color also is changed from orange to light grey. 
+
+### **Added Character button and page - 12/29** 
+
+To implement character selection rather than just one knight, there is going to be a page with 4-5 different characters to choose from. Some characters may include knight, wizard, witch, werewolf, healer, and zombie. Each with its own abilities, modifiers, and attributes stored in classes. For instance, a healer might have more health than a regular knight, or a witch can cast spells similar to a wizard. 
