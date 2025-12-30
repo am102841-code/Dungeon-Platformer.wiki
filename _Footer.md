@@ -3,7 +3,7 @@
 
 The Spike Class had a simple collision mechanism had many bugs and caused errors. The game felt unpolished with the lagging spikes and disoriented collisions. After redoing the full spike code, all the spikes with the health bar made each level even better. Additionally, the Coin Class had made the coins not show up on the screen so points were randomly added randomly causing confusion. The newly written Coin Class code made the golden circular coins have a clear purpose in the game, and it makes more room for future expansions like using coins to buy player skins or powerups. 
 
-Full spike class code in Spike.py
+Full spike class code is in [Spike.py](https://github.com/am102841-code/Dungeon-Platformer/blob/main/Spike.py)
 
 ### **Added Dungeon Music Tracks to levels 1-5 - 12/25**
 
@@ -23,3 +23,5 @@ The game menu has a grey background compared to the light blue background from b
 ### **Added Character button and page - 12/29** 
 
 To implement character selection rather than just one knight, there is going to be a page with 4-5 different characters to choose from. Some characters may include knight, wizard, witch, werewolf, healer, and zombie. Each with its own abilities, modifiers, and attributes stored in classes. For instance, a healer might have more health than a regular knight, or a witch can cast spells similar to a wizard. 
+
+Code so far is in [CharacterSelection.py](https://github.com/am102841-code/Dungeon-Platformer/blob/main/CharacterSelection.py)
