@@ -25,3 +25,7 @@ The game menu has a grey background compared to the light blue background from b
 To implement character selection rather than just one knight, there is going to be a page with 4-5 different characters to choose from. Some characters may include knight, wizard, witch, werewolf, healer, and zombie. Each with its own abilities, modifiers, and attributes stored in classes. For instance, a healer might have more health than a regular knight, or a witch can cast spells similar to a wizard. 
 
 Code so far is in [CharacterSelection.py](https://github.com/am102841-code/Dungeon-Platformer/blob/main/CharacterSelection.py)
+
+### **Implemented three different characters - 12/30 and 1/1** 
+
+The two new characters are the Wizard and Knight. The previous knight sprite is now the archer, so there is a new knight. Future characters may include a werewolf, zombie, and slime. The player needs to select a character from the menu before playing any of the levels including the tutorial level. 
